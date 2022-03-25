@@ -35,5 +35,5 @@ The party discloses its personal information, such as contact information or pos
 
 **app-ads.txt**
 
-**facebook.com, 420975525826273, RESELLER, c3e20eee3f780d68**
+**facebook.com, 196723976002153, RESELLER, c3e20eee3f780d68**
 
