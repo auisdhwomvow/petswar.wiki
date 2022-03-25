@@ -1,1 +1,1 @@
-facebook.com, 420975525826273, DIRECT, c3e20eee3f780d68
+facebook.com, 420975525826273, RESELLER, c3e20eee3f780d68
